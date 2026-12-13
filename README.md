@@ -18,6 +18,8 @@ Alle i Nav kan logge inn med Azure AD. Adressen er [sp-forsikring-statistikk.ans
 pnpm install
 ```
 
+Installer pre-commit-hooken med `pnpm run install-precommit-hooks`. Den retter og formaterer filene du committer, og kjører typesjekken.
+
 ```bash
 pnpm run dev
 ```
