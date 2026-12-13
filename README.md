@@ -10,7 +10,7 @@ Alle i Nav kan logge inn med Azure AD. Adressen er [sp-forsikring-statistikk.ans
 
 ## Integrasjoner
 
-- **Henter** summene fra [sp-forsikring](https://github.com/navikt/helse-sp-forsikring), på vegne av den innloggede brukeren.
+- **Henter** summene fra [sp-forsikring](https://github.com/navikt/sp-forsikring), på vegne av den innloggede brukeren.
 
 ## Kjør lokalt
 
